@@ -1,0 +1,27 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.85rem 1.6rem;
+  border-radius: 999px;
+  font-weight: 600;
+  font-family: $font-ui;
+  transition: $transition;
+}
+
+.card {
+  background: #fff;
+  border-radius: $radius-md;
+  padding: 1.8rem;
+  box-shadow: $shadow-card;
+  border: 1px solid rgba(92, 51, 23, 0.08);
+  transition: $transition;
+}
+
+.section-title {
+  font-family: $font-display;
+  font-size: clamp(2rem, 3vw, 3rem);
+  margin-top: 12px;
+  margin-bottom: 16px;
+}
